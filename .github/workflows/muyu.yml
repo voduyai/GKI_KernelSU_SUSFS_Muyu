@@ -54,7 +54,8 @@ jobs:
             -f allow_version_mismatch=false \
             -f kernel_build_version=6.1.x-android14 \
             -f os_patch_level=2025-06 \
-            -f page_size=4k             -f rom="$ROM" \
+            -f page_size=4k \
+            -f rom="$ROM" \
             -f brand_name=stock \
             -f keep_kmi=false \
             -f commit_mode=latest \
